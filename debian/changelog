@@ -1,14 +1,18 @@
-libiberty (20211102.1-1+dde) UNRELEASED; urgency=medium
+libiberty (20230104-1) unstable; urgency=medium
 
-  * update
+  * Update to 20230104.
+  * Add a DEP-8 test leveraging some functionality of libiberty (John Scott).
+    Closes: #1014696.
+  * Bump standards version.
+  * Update copyright years.
 
- -- Debian GCC Maintainers <debian-gcc@lists.debian.org>  Tue, 26 Jul 2022 10:54:43 +0800
+ -- Matthias Klose <doko@debian.org>  Wed, 04 Jan 2023 08:56:31 +0100
 
-libiberty (20211102.1-1+dde) unstable; urgency=medium
+libiberty (20220713-1) unstable; urgency=medium
 
-  * Add sunway support.
+  * Update to 20220713.
 
- -- Miao Changwei <miaochangwei@uniontech.com>  Thu, 19 May 2022 13:23:05 +0800
+ -- Matthias Klose <doko@debian.org>  Wed, 13 Jul 2022 17:27:55 +0200
 
 libiberty (20211102-1) unstable; urgency=medium
 
