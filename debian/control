@@ -4,7 +4,7 @@ Priority: optional
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
 Uploaders: Matthias Klose <doko@debian.org>
 Build-Depends: debhelper (>= 11)
-Standards-Version: 4.6.0
+Standards-Version: 4.6.1
 Homepage: http://gcc.gnu.org/
 
 Package: libiberty-dev
